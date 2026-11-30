@@ -40,8 +40,8 @@ of the series [*From Field to Code*](https://elviragd-lab.github.io).
 | Site | Why |
 |---|---|
 | Puerto de Pajares (pilot), ETRS89 / UTM 30N (EPSG:25830), X 270 000–278 000, Y 4 759 000–4 767 000 | Atlantic mountain forest, two survey series on both sides of the pass |
-| Galicia | eucalyptus, leaf-off survey — blind transfer |
-| A Mediterranean site | other climate — blind transfer |
+| Northern Galicia (second main site) | fast-growing eucalyptus and pine; a blind run with the same code and the same parameters, fixed before the site frame is chosen |
+| A Mediterranean site (optional, outside the core) | other climate — blind transfer |
 
 ## How the results are checked
 
