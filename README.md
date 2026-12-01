@@ -25,8 +25,8 @@ of the series [*From Field to Code*](https://elviragd-lab.github.io).
   regrowth in line corridors, corridor edges and undisturbed forest.
 - A **passport of every survey strip**: usable, corrected or excluded — and why.
 - A **report on where the numbers can be trusted**.
-- For non-programmers — a **QGIS plugin**: draw an area, press "Calculate"; the plugin downloads
-  the PNOA tiles itself. For technical users — a Python package and command line.
+- For non-programmers — a **QGIS plugin** (planned): draw an area, press "Calculate". For technical
+  users — a Python package and command line.
 
 ## What it does not promise
 
@@ -50,6 +50,12 @@ Every step writes a number that can fail, and the pass/fail thresholds are commi
 a noise estimate from two surveys close in time, stable surfaces (roads, roofs, rock), and the
 National Forest Inventory tables.
 
+All three national coverages are used in each survey series. The growth rate of a cell is the
+slope of a line through the three dates; the middle coverage gives a closure check — how far it
+lies from the line between the first and the last survey. Surveys are aligned horizontally as
+well as vertically before any height is compared: on a 30° slope a horizontal offset of 0.3 m
+is a height error of about 0.17 m.
+
 ## Install (development)
 
 ```bash
@@ -61,7 +67,9 @@ pytest
 
 ## Data
 
-No LiDAR data is stored in this repository; the code downloads PNOA tiles itself.
+No LiDAR data is stored in this repository. PNOA tiles come from the download centre of CNIG
+(https://centrodedescargas.cnig.es); whether the tool fetches them itself or reads them from a
+local folder is decided in the data step (3.1).
 PNOA data: "PNOA cedido por © Instituto Geográfico Nacional" (CC BY 4.0, scne.es).
 
 ## Licence

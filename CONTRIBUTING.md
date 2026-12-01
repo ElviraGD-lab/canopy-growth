@@ -8,7 +8,7 @@ Thank you for your interest in `canopy-growth`.
   from a branch. Every pull request must keep the tests passing (`pytest`).
 - **Thresholds:** values in `config/acceptance.yaml` are not changed after a result has been
   seen; a change needs a reason recorded in the repository.
-- **Data:** never commit LiDAR files, rasters or keys; the code downloads PNOA tiles itself.
+- **Data:** never commit LiDAR files, rasters or keys; PNOA tiles stay outside the repository.
 
 ## Development setup
 
