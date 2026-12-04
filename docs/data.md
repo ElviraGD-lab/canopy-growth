@@ -14,7 +14,7 @@ The data are not stored in this repository. This file says where each set comes 
 
 | Data | Used for | Publisher | Source | Format, CRS | Licence (SPDX) | Attribution |
 |---|---|---|---|---|---|---|
-| PNOA-LiDAR point clouds, coverages 1-3, Asturias and Castilla y León | ground and canopy height at three dates | IGN, CNIG | [1] | LAZ; ETRS89 / UTM 30N (EPSG:25830) | CC-BY-4.0 | "PNOA cedido por © Instituto Geográfico Nacional" |
+| PNOA-LiDAR point clouds, coverages 1-3, Asturias and Castilla y León | ground and canopy height at three dates | IGN, CNIG | [1] | LAZ; ETRS89 / UTM 30N (EPSG:25830) | CC-BY-4.0 | "LiDAR-PNOA-cob1 2012 CC-BY 4.0 scne.es" (CNIG wording, one per coverage and year) |
 | Flight strip tables and calibration reports | date and sensor of every strip | IGN, CNIG | [1] | shapefile, PDF | CC-BY-4.0 | same |
 | PNOA-LiDAR technical specifications | allowed error of each survey | IGN | [2] | PDF | CC-BY-4.0 | same |
 | MDT02, 2nd coverage | height check, slope, elevation belts | IGN, CNIG | [1] | raster 2 m; ETRS89 / UTM 30N (EPSG:25830) | CC-BY-4.0 | "MDT02-cob2 2015-2021 CC-BY 4.0 scne.es" |

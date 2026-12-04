@@ -70,7 +70,7 @@ pytest
 No LiDAR data is stored in this repository. PNOA tiles come from the download centre of CNIG
 (https://centrodedescargas.cnig.es); whether the tool fetches them itself or reads them from a
 local folder is decided in the data step (3.1).
-PNOA data: "PNOA cedido por © Instituto Geográfico Nacional" (CC BY 4.0, scne.es).
+PNOA data: "LiDAR-PNOA-cob<coverage> <year> CC-BY 4.0 scne.es", for example "LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es"; products built from them: the same words after "Obra derivada de" (wording given by CNIG on the page of each coverage).
 Every data set the tool uses, what it is for, its source, format and licence: [docs/data.md](docs/data.md).
 
 ## Licence
