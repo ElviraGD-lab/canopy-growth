@@ -56,6 +56,10 @@ lies from the line between the first and the last survey. Surveys are aligned ho
 well as vertically before any height is compared: on a 30° slope a horizontal offset of 0.3 m
 is a height error of about 0.17 m.
 
+The study plan was preregistered on OSF on 7 December 2026, before any growth was computed:
+https://doi.org/10.17605/OSF.IO/8ZJ2P. Any change to the registered plan is recorded with its
+date and reason in [`docs/deviations.md`](docs/deviations.md).
+
 ## Install (development)
 
 ```bash
